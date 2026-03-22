@@ -1,0 +1,28 @@
+{
+  "name": "@gonzih/skills-ops",
+  "version": "1.0.0",
+  "description": "Claude Code skill suite for operations managers, COOs, and business operations teams.",
+  "type": "module",
+  "bin": {
+    "skills-ops": "./install.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "files": [
+    "install.js",
+    "skills/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "operations",
+    "sop",
+    "vendor-evaluation",
+    "budget",
+    "process-audit"
+  ],
+  "author": "gonzih",
+  "license": "MIT"
+}
