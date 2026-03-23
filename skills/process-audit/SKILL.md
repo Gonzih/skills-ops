@@ -31,3 +31,9 @@ Produce a prioritized recommendation table with columns: Recommendation | Root c
 
 ## Example outputs
 A structured audit report with a current-state process map, a categorized list of bottlenecks and waste with severity notes, and a prioritized improvement table — typically 600–1000 words depending on process complexity.
+
+## Live Data Sources
+- **BLS productivity statistics** — Bureau of Labor Statistics API (api.bls.gov) for industry productivity benchmarks to contextualize audit findings
+- **OSHA safety guidelines** — osha.gov regulations for identifying compliance gaps in operational processes
+- **Lean manufacturing frameworks** — Lean/DOWNTIME and Toyota Production System references for waste categorization and improvement patterns
+- **Six Sigma process templates** — DMAIC framework references for structured root-cause analysis and process improvement

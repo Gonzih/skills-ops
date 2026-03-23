@@ -33,3 +33,8 @@ Review for: Is the ask specific? Are ROI assumptions defensible? Is the risk of 
 
 ## Example outputs
 A 500–700 word memo in professional business format with a cost table, ROI summary, and a single clear funding ask — suitable for a finance review meeting or async approval workflow.
+
+## Live Data Sources
+- **BLS productivity statistics** — Bureau of Labor Statistics API (api.bls.gov) for labor cost benchmarks and productivity data to support ROI calculations
+- **Federal Reserve economic indicators (FRED)** — FRED API (fred.stlouisfed.org) for interest rates, inflation, and macroeconomic context
+- **Census Business Patterns data** — U.S. Census Bureau API for industry cost benchmarks and market sizing data
