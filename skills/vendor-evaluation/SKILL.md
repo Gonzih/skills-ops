@@ -32,3 +32,9 @@ Create a matrix: rows = criteria, columns = vendors. For each cell, show raw sco
 
 ## Example outputs
 A Markdown document with a criteria-weight table, a 1–5 rubric with anchors, a scored comparison matrix with weighted totals, and a 2–3 paragraph recommendation — ready to share with stakeholders for a go/no-go decision.
+
+## Live Data Sources
+- **Dun & Bradstreet business credit signals** — D&B API for vendor credit scores, payment history, and financial stability ratings
+- **BBB ratings** — Better Business Bureau ratings API for vendor reputation and complaint history
+- **G2/Capterra software reviews** — G2 and Capterra APIs for crowd-sourced software vendor reviews and ratings
+- **SEC EDGAR vendor financials** — SEC EDGAR public filings API for reviewing financial health of publicly traded vendors

@@ -34,3 +34,9 @@ Check that every step has a clear owner, that the procedure can be followed with
 
 ## Example outputs
 A 400–800 word SOP document with clearly numbered steps, a roles table, and a version history footer — formatted in Markdown and ready to drop into Confluence, Notion, or Google Docs.
+
+## Live Data Sources
+- **ISO standards summaries** — iso.org public standards catalog for referencing applicable ISO process standards
+- **OSHA safety guidelines** — osha.gov regulations and guidelines API for safety-related SOPs
+- **Six Sigma process templates** — industry-standard DMAIC and DMADV templates for process documentation
+- **Lean manufacturing frameworks** — Lean/Toyota Production System principles for waste reduction and process efficiency
